@@ -1,9 +1,9 @@
 import { useState } from "react";
-import Header from "./components/Header";
+import Header from "./Components/Header";
 import Hero from "./Components/Hero";
-import Tabs from "./components/Tabs";
-import BgShape from "./components/BgShape";
-import Footer from "./components/Footer";
+import Tabs from "./Components/Tabs";
+import BgShape from "./Components/BgShape";
+import Footer from "./Components/Footer";
 import FloatingControls from "./Components/FloatingControls";
 import Container from "./components/ui/Container";
 import Intro from "./sections/Intro";
